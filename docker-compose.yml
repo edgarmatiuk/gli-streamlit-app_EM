@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  geo-app:
+    build: .
+    container_name: gli_analiza
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
